@@ -1,0 +1,13 @@
+# Archivos de sistema de Linux
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Carpetas de Git
+.git/
+
+git add .
+git commit -m "Estructura inicial de carpetas"
+
+git remote add origin https://github.com/NahuelRDiaz/nutritap git branch -M maingit push -u origin main
